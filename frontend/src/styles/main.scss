@@ -1,0 +1,17 @@
+// The original version 28 CSS is retained in full so the shared design does not drift.
+@use './portal.css';
+
+$chart-size: 138px;
+.report-donut.recharts-enabled {
+  position: relative;
+  background: transparent !important;
+  &::before { display: none; }
+  .report-donut-chart {
+    position: absolute;
+    inset: 0;
+    width: $chart-size;
+    height: $chart-size;
+    pointer-events: none;
+  }
+  .donut-center { pointer-events: none; }
+}
